@@ -1,7 +1,7 @@
 class Solution {
 public:
     char repeatedCharacter(string s) {
-        vector<char> freq(26, 0);
+        vector<int> freq(26, 0);
 
         char letter;
         for(int i = 0; i < s.size(); i++){
