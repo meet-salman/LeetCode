@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/meet-salman/LeetCode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/meet-salman/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/meet-salman/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/meet-salman/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/meet-salman/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/meet-salman/LeetCode/tree/master/0415-add-strings) |
 | [1448-maximum-69-number](https://github.com/meet-salman/LeetCode/tree/master/1448-maximum-69-number) |
@@ -282,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/meet-salman/LeetCode/tree/master/0496-next-greater-element-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/meet-salman/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
