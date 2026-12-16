@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/meet-salman/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/meet-salman/LeetCode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/meet-salman/LeetCode/tree/master/0136-single-number) |
+| [0198-house-robber](https://github.com/meet-salman/LeetCode/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/meet-salman/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/meet-salman/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/meet-salman/LeetCode/tree/master/0268-missing-number) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/meet-salman/LeetCode/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/meet-salman/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/meet-salman/LeetCode/tree/master/0392-is-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/meet-salman/LeetCode/tree/master/0931-minimum-falling-path-sum) |
