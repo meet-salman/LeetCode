@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/meet-salman/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1468-check-if-n-and-its-double-exist](https://github.com/meet-salman/LeetCode/tree/master/1468-check-if-n-and-its-double-exist) |
 | [2351-first-letter-to-appear-twice](https://github.com/meet-salman/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
+| [2716-minimize-string-length](https://github.com/meet-salman/LeetCode/tree/master/2716-minimize-string-length) |
 ## Two Pointers
 |  |
 | ------- |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1508-longest-happy-prefix](https://github.com/meet-salman/LeetCode/tree/master/1508-longest-happy-prefix) |
 | [2351-first-letter-to-appear-twice](https://github.com/meet-salman/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/meet-salman/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [2716-minimize-string-length](https://github.com/meet-salman/LeetCode/tree/master/2716-minimize-string-length) |
 ## String Matching
 |  |
 | ------- |
