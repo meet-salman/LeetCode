@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/meet-salman/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/meet-salman/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/meet-salman/LeetCode/tree/master/0415-add-strings) |
+| [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
 | [1448-maximum-69-number](https://github.com/meet-salman/LeetCode/tree/master/1448-maximum-69-number) |
 ## Sorting
 |  |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/meet-salman/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/meet-salman/LeetCode/tree/master/0392-is-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/meet-salman/LeetCode/tree/master/0931-minimum-falling-path-sum) |
+| [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
 | [1143-longest-common-subsequence](https://github.com/meet-salman/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -302,4 +304,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/meet-salman/LeetCode/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
