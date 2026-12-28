@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0742-to-lower-case](https://github.com/meet-salman/LeetCode/tree/master/0742-to-lower-case) |
 | [0796-rotate-string](https://github.com/meet-salman/LeetCode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/meet-salman/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/meet-salman/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/meet-salman/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1508-longest-happy-prefix](https://github.com/meet-salman/LeetCode/tree/master/1508-longest-happy-prefix) |
 | [2351-first-letter-to-appear-twice](https://github.com/meet-salman/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/meet-salman/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/meet-salman/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/meet-salman/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/meet-salman/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/meet-salman/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Rolling Hash
 |  |
