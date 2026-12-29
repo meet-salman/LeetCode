@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/meet-salman/LeetCode/tree/master/0415-add-strings) |
 | [1025-divisor-game](https://github.com/meet-salman/LeetCode/tree/master/1025-divisor-game) |
 | [1448-maximum-69-number](https://github.com/meet-salman/LeetCode/tree/master/1448-maximum-69-number) |
+| [3894-traffic-signal-color](https://github.com/meet-salman/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/meet-salman/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/meet-salman/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2716-minimize-string-length](https://github.com/meet-salman/LeetCode/tree/master/2716-minimize-string-length) |
+| [3894-traffic-signal-color](https://github.com/meet-salman/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/meet-salman/LeetCode/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/meet-salman/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/meet-salman/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/meet-salman/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
